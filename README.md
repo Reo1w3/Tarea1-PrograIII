@@ -19,7 +19,21 @@ Bienvenido a la aplicación PacienteApp. Sigue estos pasos para comenzar.
       mysql -u root -p paciente < Paciente\paciente_dump.sql
       ```
 
-## Paso 2: Iniciar la Aplicación
+## Paso 2: Configurar la Conexión a Base de Datos
+
+Antes de iniciar la aplicación, es necesario configurar las credenciales de la base de datos.
+
+1. Abre el archivo **`Paciente\src\main\resources\application.properties`**.
+2. Modifica las siguientes líneas con tu usuario y contraseña de MySQL:
+
+   ```properties
+   spring.datasource.username=tu_usuario
+   spring.datasource.password=tu_contraseña
+   ```
+
+3. Guarda los cambios.
+
+## Paso 3: Iniciar la Aplicación
 
 Hemos creado un script automático para facilitar todo.
 
