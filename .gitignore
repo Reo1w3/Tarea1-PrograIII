@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.gradle/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

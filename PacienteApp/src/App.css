@@ -1,0 +1,161 @@
+.pagina {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  /* Prevent page scroll so menu stays fixed */
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive;
+  background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet);
+  color: blue;
+}
+
+.menu {
+  width: 250px;
+  min-width: 250px;
+  /* prevent squishing */
+  height: 100%;
+  overflow-y: auto;
+  background-color: #00ff00;
+  /* Neon Green */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-right: 10px dotted red;
+}
+
+.menu button {
+  width: 100%;
+  padding: 15px;
+  background: yellow;
+  border: 5px solid blue;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive;
+  font-size: 18px;
+  color: red;
+  font-weight: bold;
+  box-shadow: 5px 5px 0px black;
+}
+
+.menu button:hover {
+  background: magenta;
+  color: white;
+  transform: rotate(-5deg);
+}
+
+.contenido {
+  flex: 1;
+  height: 100%;
+  overflow-y: auto;
+  /* Scroll content independently */
+  padding: 40px;
+  background-color: white;
+  background-image: linear-gradient(to bottom, #ff00ff, #00ffff);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 30px;
+  color: red;
+  font-size: 48px;
+  text-shadow: 3px 3px 0px yellow, 6px 6px 0px blue;
+  text-align: center;
+  border: 5px dashed purple;
+  background: white;
+  padding: 10px;
+}
+
+/* Forms */
+form {
+  background: cyan;
+  padding: 30px;
+  border: 10px groove orange;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: purple;
+  font-size: 20px;
+  text-decoration: underline;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 4px solid red;
+  font-size: 18px;
+  background-color: yellow;
+  color: blue;
+  font-family: 'Comic Sans MS';
+}
+
+button[type="submit"] {
+  margin-top: 25px;
+  width: 100%;
+  background: linear-gradient(to bottom, red, yellow);
+  color: blue;
+  font-weight: 900;
+  padding: 20px;
+  border: 5px outset pink;
+  font-size: 24px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(to top, blue, green);
+  color: white;
+  cursor: help;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 5px;
+  background: pink;
+  border: 10px double blue;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: center;
+  border: 3px solid green;
+}
+
+th {
+  background-color: yellow;
+  color: red;
+  font-size: 20px;
+}
+
+tr:nth-child(even) {
+  background-color: orange;
+}
+
+tr:nth-child(odd) {
+  background-color: lime;
+}
+
+td button {
+  margin: 5px;
+  font-size: 14px;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+td button:first-child {
+  background-color: blue;
+  color: white;
+}
+
+td button:last-child {
+  background-color: red;
+  color: yellow;
+  font-weight: bold;
+}
